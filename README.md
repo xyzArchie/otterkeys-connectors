@@ -53,6 +53,15 @@ https://otterkeys.com/mcp
 
 ### Client setup
 
+#### ChatGPT
+
+For manual custom MCP setup in ChatGPT, use the real-data endpoint below and choose OAuth. The public directory listing is still undergoing preparation for review.
+
+```text
+https://otterkeys.com/mcp/chatgpt
+```
+
+
 <details>
 <summary><strong>Gemini CLI</strong></summary>
 
