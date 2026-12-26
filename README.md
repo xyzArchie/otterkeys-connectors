@@ -19,3 +19,5 @@ Otterkeys checks public sources and buyer-provided facts. It does not provide a 
 - [Privacy](https://otterkeys.com/privacy) and [Terms](https://otterkeys.com/terms)
 
 Developer contact: api@otterkeys.com.
+
+The connector configuration files are distributed under the [connector configuration license](LICENSE). Otterkeys is an independently operated service; this repository belongs to its developer.
