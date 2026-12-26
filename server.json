@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.otterkeys/property-research",
+  "title": "Otterkeys",
+  "description": "Research UK properties, compare sold prices, check local evidence and manage a home shortlist.",
+  "version": "0.1.0",
+  "websiteUrl": "https://otterkeys.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://otterkeys.com/mcp"
+    }
+  ]
+}

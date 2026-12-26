@@ -1,0 +1,11 @@
+{
+  "name": "otterkeys",
+  "version": "0.1.0",
+  "description": "Research UK properties, compare sold prices and local evidence, and manage a saved shortlist.",
+  "mcpServers": {
+    "otterkeys": {
+      "httpUrl": "https://otterkeys.com/mcp",
+      "timeout": 120000
+    }
+  }
+}
